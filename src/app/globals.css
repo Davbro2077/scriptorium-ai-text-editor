@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper-primary: #FAF7F2;
+  --bg-paper-secondary: #F3EFE6;
+  --bg-paper-tertiary: #EAE4D7;
+  --bg-paper-elevated: #FFFFFF;
+  --text-ink-primary: #1C1B18;
+  --text-ink-secondary: #57534E;
+  --text-ink-muted: #8C857B;
+  --border-paper: #E5DEC9;
+  --border-paper-strong: #D4CBB8;
+  --accent-emerald: #0D9488;
+  --accent-emerald-hover: #0F766E;
+  --accent-emerald-soft: #E6F6F4;
+  --accent-emerald-border: #99F6E4;
+}
+
+body {
+  background-color: var(--bg-paper-primary);
+  color: var(--text-ink-primary);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Крупная журнальная типографика для чтения и редактуры */
+.editorial-prose {
+  font-family: var(--font-serif), Georgia, Cambria, "Times New Roman", Times, serif;
+  font-size: 1.15rem;
+  line-height: 1.85;
+  color: var(--text-ink-primary);
+  letter-spacing: -0.005em;
+}
+
+.editorial-prose p {
+  margin-bottom: 1.35em;
+}
+
+.editorial-prose h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0.5em;
+  margin-bottom: 0.75em;
+  color: #141311;
+  letter-spacing: -0.02em;
+}
+
+.editorial-prose h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  color: #1C1B18;
+}
+
+.editorial-prose h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+}
+
+.editorial-prose code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  background-color: #EFECE4;
+  padding: 0.15em 0.4em;
+  border-radius: 0.3rem;
+  color: #0F766E;
+}
+
+.editorial-prose pre {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  background-color: #23211E;
+  color: #F5F2EB;
+  padding: 1.15rem 1.35rem;
+  border-radius: 0.65rem;
+  overflow-x: auto;
+  margin-bottom: 1.4em;
+}
+
+/* Тонкие скроллбары в стиле книжного редактора */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6CFC2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8AFA0;
+}
