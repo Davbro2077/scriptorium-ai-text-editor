@@ -217,9 +217,7 @@ export default function ImportModal({
                 ref={folderInputRef}
                 type="file"
                 multiple
-                // @ts-expect-error webkitdirectory is standard in modern browsers
                 webkitdirectory="true"
-                directory="true"
                 className="hidden"
                 data-testid="folder-upload-input"
                 onChange={(e) => handleFileSelection(e.target.files)}

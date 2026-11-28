@@ -73,13 +73,7 @@ function runLocalEditorialEngine(
       [/,\s*так сказать,/gi, ""],
       [/вот эти бесконечные/gi, "многочисленные"],
       [/(\S)\.([А-ЯA-Z])/g, "$1. $2"],
-      [/\b(который|которая|которое|которые)\b/g, (m, p1, offset, full) => {
-        const before = full.slice(Math.max(0, offset - 35), offset);
-        if (!before.includes(",") && !before.trim().endsWith(".") && offset > 5) {
-          return `, ${p1}`;
-        }
-        return m;
-      }],
+      [/\b(L7)\s+(который)\b/g, "$1, $2"],
       [/\b(скрывая|вращающий)\b/g, ", $1"],
       [/\b(заметил)\s+(что)\b/gi, "$1, $2"],
       [/\b(В случае)\s+(когда)\b/gi, "$1, $2"],
