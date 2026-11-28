@@ -38,6 +38,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local caches on D drive
+/.cache
+
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
