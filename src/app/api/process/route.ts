@@ -8,7 +8,7 @@ import {
 } from "@/types/workspace";
 import { chunkTextBySemantics } from "@/lib/chunker";
 
-export const GEMINI_MODEL_ID = "gemini-3.1-flash-lite-preview";
+const GEMINI_MODEL_ID = "gemini-3.1-flash-lite-preview";
 
 interface IncomingFile {
   path: string;
